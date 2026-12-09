@@ -1,0 +1,11 @@
+{
+  "findings": [
+    {
+      "size": "10px",
+      "text": "GOD NUMBER LOOKUP",
+      "type": "small-text"
+    }
+  ],
+  "overflow": false,
+  "viewport": 390
+}

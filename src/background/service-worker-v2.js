@@ -9,6 +9,7 @@ import {
 } from "../adapters/nhentai/nhentai-v2.js";
 
 import { createApiScheduler, createRateStore } from "./api-scheduler.js";
+import { createTextLookupSession } from "./text-lookup-session.js";
 
 const REQUEST_TIMEOUT_MS = 20000;
 const schedule = createApiScheduler(createRateStore(chrome.storage.local));
@@ -19,6 +20,8 @@ chrome.runtime.onConnect.addListener((port) => {
   }
   let started = false;
   let disconnected = false;
+  let mixedSession = null;
+  let mixedBatchId = null;
   const controller = new AbortController();
   port.onDisconnect.addListener(() => { disconnected = true; controller.abort(); });
   const emit = (message) => {
@@ -28,8 +31,24 @@ chrome.runtime.onConnect.addListener((port) => {
   };
   port.onMessage.addListener((message) => {
     if (message?.type === "PING") { emit({ type: "PONG" }); return; }
+    const messageType = validateRuntimeMessage(message);
+    if (mixedSession) {
+      if (!messageType) return;
+      if (message.batchId !== mixedBatchId) return;
+      if (messageType === "SELECT_CANDIDATE") mixedSession.select(message.entryId, message.candidateId);
+      if (messageType === "SKIP_ENTRY") mixedSession.skip(message.entryId);
+      return;
+    }
     if (started) return;
     started = true;
+    if (messageType === "MIXED_LOOKUP") {
+      try {
+        mixedBatchId = message.batchId;
+        mixedSession = createTextLookupSession({ input: message.input, batchId: mixedBatchId, fetchJson, emit, signal: controller.signal });
+        mixedSession.start().catch(error => emit({ type: "ERROR", error: safeErrorMessage(error) }));
+      } catch (error) { emit({ type: "ERROR", error: safeErrorMessage(error) }); }
+      return;
+    }
     if (validateRuntimeMessage(message) !== "BATCH_LOOKUP") {
       emit({ type: "ERROR", error: "訊息格式無效。" }); return;
     }
@@ -56,6 +75,7 @@ async function handleMessage(message, sender) {
   }
   const messageType = validateRuntimeMessage(message);
   if (!messageType) return { ok: false, error: "訊息格式無效。" };
+  if (!["LOOKUP", "BATCH_LOOKUP"].includes(messageType)) return { ok: false, error: "請使用側邊面板的查詢連線。" };
   if (messageType === "BATCH_LOOKUP") return await handleBatchLookup(message.numbers);
 
   const validation = validateLookupNumber(message.number);

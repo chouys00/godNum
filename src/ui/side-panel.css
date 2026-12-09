@@ -1,20 +1,78 @@
-:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+:root {
+  color-scheme: light dark;
+  font-family: "Segoe UI", "Microsoft JhengHei", system-ui, sans-serif;
+  --bg: #f5f5f8; --surface: #fff; --text: #242537; --muted: #626477;
+  --border: #dcdde6; --accent: #5146a8; --accent-hover: #40358e;
+  --tint: #efedf9; --success: #276346; --error: #a52a3e; --notice: #76521c;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px;
+  --radius: 12px;
+  background: var(--bg); color: var(--text); font-size: 14px; line-height: 1.6;
+}
+* { box-sizing: border-box; }
 body { margin: 0; min-width: 280px; }
-main { display: grid; gap: 12px; padding: 16px; }
-h1 { font-size: 1.2rem; margin: 0; }
-h2 { font-size: 1rem; margin: 0; }
-form { display: grid; gap: 8px; }
-input, textarea, button { font: inherit; padding: 8px; }
-input:focus-visible, textarea:focus-visible, button:focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
-p { margin: 0; }
-#status[data-kind="error"] { color: #b00020; }
-.batch-result { display: grid; gap: 8px; border-top: 1px solid currentColor; padding-top: 12px; }
-#batch-result-list { display: grid; gap: 16px; }
-.batch-result h3, .batch-result h4 { margin: 0; font-size: 1rem; }
-.batch-result h4 { font-size: 0.9rem; }
-.source-fields { display: grid; grid-template-columns: max-content 1fr; gap: 4px 10px; margin: 0; }
-.source-fields dt { font-weight: 600; }
-.source-fields dd { margin: 0; overflow-wrap: anywhere; }
-.chinese-versions { display: grid; gap: 8px; }
-a { overflow-wrap: anywhere; }
+main { display: grid; gap: var(--space-3); padding: 20px 16px 32px; max-width: 720px; margin-inline: auto; }
+.app-header { display: flex; gap: 12px; align-items: center; padding-bottom: 8px; }
+.brand-mark { display: grid; place-items: center; width: 40px; height: 40px; flex: 0 0 40px; background: var(--accent); color: #fff; border-radius: 11px; font-size: 13px; font-weight: 700; letter-spacing: .04em; }
+.eyebrow { color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .06em; }
+.platform-label { margin-left: auto; color: var(--muted); border: 1px solid var(--border); border-radius: 6px; padding: 1px 7px; white-space: nowrap; font-size: 12px; }
+h1 { font-size: 20px; line-height: 1.4; margin: 0; font-weight: 650; }
+h2, h3, h4 { font-size: 14px; line-height: 1.6; margin: 0; }
+p { margin: 0; overflow-wrap: anywhere; }
+form { display: grid; gap: 10px; padding: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.form-heading, .results-heading, .result-heading { display: flex; gap: 8px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+label { font-weight: 650; }
+input, textarea, button { font: inherit; }
+textarea { width: 100%; min-width: 0; min-height: 132px; resize: vertical; border: 1px solid var(--border); border-radius: 8px; padding: 11px 12px; background: var(--bg); color: var(--text); line-height: 1.7; }
+textarea::placeholder { color: var(--muted); opacity: 1; }
+textarea[aria-invalid="true"] { border-color: var(--error); }
+.form-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+button { cursor: pointer; border: 1px solid transparent; border-radius: 8px; padding: 9px 14px; min-height: 42px; background: var(--accent); color: #fff; font-weight: 600; line-height: 1.5; }
+button:hover { background: var(--accent-hover); }
+button:disabled { cursor: default; opacity: .65; }
+.secondary { border-color: var(--border); background: var(--surface); color: var(--accent); }
+.secondary:hover, .text-button:hover { background: var(--tint); }
+.text-button { background: transparent; color: var(--muted); padding-inline: 0; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.hint, #status { color: var(--muted); font-size: 12px; line-height: 1.65; }
+.results-heading { margin-top: 8px; }
+#status { min-height: 20px; }
+#status:empty::before { content: "輸入名稱或號碼，開始查找作品與版本。"; }
+#status[data-kind="error"] { color: var(--error); }
+#batch-result-list { display: grid; gap: 12px; }
+.batch-result { display: grid; gap: 12px; min-width: 0; padding: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.state-label { border-radius: 5px; padding: 2px 8px; background: var(--tint); color: var(--accent); font-size: 12px; font-weight: 600; }
+[data-state="waiting"] .state-label { background: #fbefdc; color: #76521c; }
+[data-state="complete"] .state-label { background: #e8f4ed; color: #276346; }
+[data-state="error"] .state-label { background: #fbeaf0; color: #a52a3e; }
+.query-label { color: var(--muted); font-size: 12px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+.result-body, .version-list, .chinese-versions { display: grid; gap: 12px; min-width: 0; }
+.source-fields { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 12px; margin: 0; font-size: 13px; }
+.source-fields dt { color: var(--muted); }
+.source-fields dd { margin: 0; overflow-wrap: anywhere; min-width: 0; }
+a { color: var(--accent); text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover { color: var(--accent-hover); }
+.candidate { display: grid; gap: 8px; padding: 12px; border: 1px solid var(--border); border-radius: 8px; }
+.candidate-title { font-weight: 600; }
+.candidate button { justify-self: start; }
+.notice { color: var(--notice); font-size: 12px; border-left: 2px solid currentColor; padding-left: 9px; }
+.versions { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.versions li { display: grid; gap: 3px; border-top: 1px solid var(--border); padding-top: 9px; }
+.version-meta { font-size: 12px; color: var(--muted); }
+.version-link { font-size: 13px; }
+.evidence { border-top: 1px solid var(--border); padding-top: 10px; font-size: 12px; color: var(--muted); }
+.evidence summary { cursor: pointer; }
+.evidence p { padding-top: 8px; }
 [hidden] { display: none !important; }
+@media (max-width: 360px) {
+  main { padding: 16px 12px 24px; }
+  form, .batch-result { padding: 12px; }
+  .source-fields { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .source-fields dd { margin-bottom: 6px; }
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #191a23; --surface: #242531; --text: #eff0f8; --muted: #b1b3c6; --border: #414354; --accent: #b8adff; --accent-hover: #d1caff; --tint: #37304f; --notice: #e4bb79; }
+  button:not(.secondary):not(.text-button), .brand-mark { color: #211a41; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  button { transition: background-color .12s ease; }
+}

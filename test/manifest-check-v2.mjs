@@ -4,7 +4,7 @@ import { access, readFile } from "node:fs/promises";
 const manifest = JSON.parse(await readFile(new URL("../manifest.json", import.meta.url), "utf8"));
 assert.equal(manifest.manifest_version, 3);
 assert.equal(manifest.minimum_chrome_version, "114");
-assert.equal(manifest.version, "0.4.1");
+assert.equal(manifest.version, "0.5.1");
 assert.equal(manifest.background.type, "module");
 assert.deepEqual(manifest.permissions, ["sidePanel", "search", "storage"]);
 assert.deepEqual(manifest.host_permissions, ["https://nhentai.net/*"]);

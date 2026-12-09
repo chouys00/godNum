@@ -12,5 +12,12 @@
 | ACC-A5-001 | A5 | non-blocking | superseded | 修訂 5 取消舊 DLsite 整合驗收；新實作另立 I2／A6 | 2026-09-12 | 範圍變更 |
 | ACC-A6-001 | A6 | blocking | pending | 待使用者完成第一版整體操作驗收 |  |  |
 | ACC-I2-002 | I2 | non-blocking | passed | v0.4.1 共用排程 20／10 次滑動窗口、計時器延遲、重啟與 429 冷卻、取消、儲存故障、查詢隔離、串流 UI、候選去重測試與完整品質閘門通過；模擬數據見 QUERY_PERFORMANCE.md，非實站驗收 | 2026-09-13 | Codex |
+| ACC-TEXT-001 | A6 | non-blocking | passed | v0.5.0 混合輸入、候選核對／合併、訊息驗證、接續批次、取消、預算及原數字回歸；npm run quality 通過，55 個 JS 與七種違規 fixture。TEXT_SEARCH_VALIDATION.md | 2026-12-08 | Codex |
+| ACC-TEXT-002 | A6 | non-blocking | passed | 虛構 metadata 瀏覽器預覽：1280／390／320 px 明暗、十筆混合、候選滑鼠／鍵盤選取、焦點、略過、錯誤與取消；等效 visual lint 0 findings／console 0。不取代實際 Chrome 擴充功能 | 2026-12-08 | Codex |
+| ACC-TEXT-003 | A6 | blocking | pending | SUP-TEXT-001／002：真實來源正反例、合併正確率、實際 Chrome 長等待／Search API／worker 生命週期及整體操作。使用者範例本次三次搜尋均為 0，不是成功正例 |  |  |
+| ACC-AUTHOR-001 | A6 | non-blocking | passed | v0.5.1 作者目錄、作者內加書名、第二頁／總請求上限、排名、完整目錄中不同標題排除及錯作者不得確認等固定測試；完整 npm run quality 通過 | 2026-12-09 | Codex |
+| ACC-AUTHOR-002 | A6 | non-blocking | passed | 正式搜尋核心＋匿名 API：三位作者取得可核對作者候選；原四書名仍未確認，另已知正例自動確認來源並接續。僅證明已執行分支，不代表原需求找回率達標或 Chrome 端到端 | 2026-12-09 | Codex |
+
+| ACC-FB-001 | A6 | non-blocking | failed | Facebook 固定 20 作品、60 情境已執行；作者＋名稱 0 自動確認，僅名稱只有 1 筆通過原作者＋標題核對，另有同名異作者與署名分類問題。格式重放 20/20 一致不代表找回品質通過；詳見 FB_CROSS_VALIDATION.md | 2026-12-09 | Codex |
 
 只有使用者能把 blocking 項目設為 `waived`，並須記錄原因與日期。所有 pending 補驗仍須保留到 A6，不因階段技術 gate 通過而消失。

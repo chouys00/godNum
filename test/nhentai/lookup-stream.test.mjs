@@ -147,6 +147,18 @@ try {
   activeStop.connection.disconnect();
   await until(() => timers.size === 0);
   assert.equal(calls.length, countBeforeActive + 1, "active request is aborted without subsequent requests");
+  const textual = port();
+  textual.connection.onMessage.fire({ type: "MIXED_LOOKUP", batchId: "integration", input: "Story\n123451" });
+  await until(() => textual.messages.some(message => message.type === "IDLE"));
+  assert.ok(textual.messages.some(message => message.entryId === "e0" && message.state === "waiting"));
+  assert.ok(textual.messages.some(message => message.entryId === "e1" && message.state === "complete"));
+  textual.connection.onMessage.fire(null); // Invalid follow-up must not crash the port listener.
+  textual.connection.onMessage.fire({ type: "SKIP_ENTRY", batchId: "wrong-batch", entryId: "e0" });
+  assert.equal(textual.done(), false);
+  textual.connection.onMessage.fire({ type: "SELECT_CANDIDATE", batchId: "integration", entryId: "e0", candidateId: 123456 });
+  assert.equal(textual.done(), false, "unlisted candidate rejected");
+  textual.connection.onMessage.fire({ type: "SKIP_ENTRY", batchId: "integration", entryId: "e0" });
+  assert.equal(textual.done(), true, "DONE is deferred until waiting entries finish");
   assert.deepEqual(Object.keys(stored).sort(), ["globalAt", "searchAt"]);
 } finally {
   globalThis.chrome = originals.chrome;

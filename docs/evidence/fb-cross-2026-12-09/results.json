@@ -1,0 +1,2395 @@
+{
+  "checked_date": "2026-12-09",
+  "version": "0.5.1",
+  "mode": "production session and scheduler, anonymous live metadata plus same-run memory replay; not Chrome extension E2E",
+  "source_collection": {
+    "browser": "Chrome",
+    "unique_works": 20,
+    "collection": "visible Facebook post/comment bibliography text, deduplicated and fixed before N searches",
+    "post_links_clicked": false,
+    "sources": [
+      {
+        "case_id": "FB01",
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid033zepKzpVBXYxfHfdZ3WpEjN8UHZ5pvPz4rh3K8j2HDxz3Uc7gkW3epzK3k7d8zCol&id=61570900978195"
+      },
+      {
+        "case_id": "FB02",
+        "url": "https://www.facebook.com/profile.php?id=61570900978195&locale=zh_TW"
+      },
+      {
+        "case_id": "FB03",
+        "url": "https://www.facebook.com/profile.php?id=61570900978195&locale=zh_TW"
+      },
+      {
+        "case_id": "FB04",
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02HwnrznYruSYR2r13PkSr51GGmsVMCBuL6J3aPFdZT9AAzXooKnXQtRpiHUU9qahQl&id=61570900978195"
+      },
+      {
+        "case_id": "FB05",
+        "url": "https://www.facebook.com/profile.php?id=61570900978195&locale=zh_TW"
+      },
+      {
+        "case_id": "FB06",
+        "url": "https://www.facebook.com/profile.php?id=61570900978195&locale=zh_TW"
+      },
+      {
+        "case_id": "FB07",
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid042wyjw7BP2S66GysfqFozjw1Np6GhopHDjseA7yRkuB3VSJ17M4sBSd3cbYbMRGol&id=61570900978195"
+      },
+      {
+        "case_id": "FB08",
+        "url": "https://www.facebook.com/profile.php?id=61570900978195&locale=zh_TW"
+      },
+      {
+        "case_id": "FB09",
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02KwzSJRb4guoWVMPR8yhNtJJbpFM9FHRERwXqxop2DRKEzYydjiXPRp6cKSnY1VKnl&id=61570900978195"
+      },
+      {
+        "case_id": "FB10",
+        "url": "https://www.facebook.com/profile.php?id=61570900978195&locale=zh_TW"
+      },
+      {
+        "case_id": "FB11",
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02yWQUYGveidB1o6V4HyyxFyPkCAPEsDCXTscEBqw71ZfybQXBjyrCLhBqYQMgNgK5l&id=61570900978195"
+      },
+      {
+        "case_id": "FB12",
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid09QR5VwcR6KuDohCYupTZZr1eMAxi9oUg67L8Qx9FvFGPECkVzZmqKQbtQM5B77c6l&id=61570900978195"
+      },
+      {
+        "case_id": "FB13",
+        "url": "https://www.facebook.com/profile.php?id=61570900978195&locale=zh_TW"
+      },
+      {
+        "case_id": "FB14",
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid032UjoArFuqwiF3uWdbJ3SjkKiUFJKtnwZKPcU6wCjSvVus1BzmRvra5ihaPok6ar7l&id=61570900978195"
+      },
+      {
+        "case_id": "FB15",
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02yyAMKvqSAmhZteVgEB8hXF7oKchVxjLwhJcH1Wmmn7pTCSwHXb6PgxygT3PifnhNl&id=61570900978195"
+      },
+      {
+        "case_id": "FB16",
+        "url": "https://www.facebook.com/profile.php?id=61570900978195&locale=zh_TW"
+      },
+      {
+        "case_id": "FB17",
+        "url": "https://www.facebook.com/profile.php?id=61570900978195&locale=zh_TW"
+      },
+      {
+        "case_id": "FB18",
+        "url": "https://www.facebook.com/profile.php?id=61570900978195&locale=zh_TW"
+      },
+      {
+        "case_id": "FB19",
+        "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid034Tr2eTkNLz2QThZJzLPCxYzD2Q29mm4sFZQrCRHf1nzkD4ac297yP9fdYyV9oTs7l&id=61570900978195"
+      },
+      {
+        "case_id": "FB20",
+        "url": "https://www.facebook.com/profile.php?id=61570900978195&locale=zh_TW"
+      }
+    ]
+  },
+  "implementation_sha256": {
+    "src/background/text-lookup-session.js": "65cb5311016c7912a6fc79184e5b38b44b7eaf00cd9f221ae02273ee6c07507b",
+    "src/core/text-query.js": "3ed80de2f501ee1c31e670909364b2a968bc41847029cd1895bc9775df7e1ad0",
+    "src/adapters/nhentai/nhentai-v2.js": "de11725dbf2a75853aa576efeaeef5b67d17737f080587c590052e0f6e50dfda",
+    "src/background/api-scheduler.js": "f4f76446277977d59701d071e03dcf855ececa88a687449debb63a48a892979f",
+    "manifest.json": "23f2748af18e558fa81a7dc6b5464c165b753c2925a36d074ecd4f5b88d31f5f"
+  },
+  "scenarios": {
+    "author_title": {
+      "live_requests": 122,
+      "replayed_responses": 0,
+      "counts": {
+        "complete": 0,
+        "waiting": 18,
+        "not_found": 2,
+        "error": 0,
+        "blocked": 0
+      },
+      "automatic_expected_matches": 0,
+      "automatic_identity_mismatches": 0
+    },
+    "title_only": {
+      "live_requests": 50,
+      "replayed_responses": 10,
+      "counts": {
+        "complete": 3,
+        "waiting": 8,
+        "not_found": 9,
+        "error": 0,
+        "blocked": 0
+      },
+      "automatic_expected_matches": 1,
+      "automatic_identity_mismatches": 2
+    },
+    "quoted_spacing": {
+      "live_requests": 0,
+      "replayed_responses": 122,
+      "counts": {
+        "complete": 0,
+        "waiting": 18,
+        "not_found": 2,
+        "error": 0,
+        "blocked": 0
+      },
+      "automatic_expected_matches": 0,
+      "automatic_identity_mismatches": 0
+    }
+  },
+  "comparisons": [
+    {
+      "case_id": "FB01",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB02",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB03",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB04",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB05",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB06",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB07",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB08",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB09",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB10",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB11",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB12",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB13",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB14",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB15",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB16",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB17",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB18",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB19",
+      "quoted_spacing_same_as_original": true
+    },
+    {
+      "case_id": "FB20",
+      "quoted_spacing_same_as_original": true
+    }
+  ],
+  "rows": [
+    {
+      "case_id": "FB01",
+      "scenario": "author_title",
+      "state": "not_found",
+      "incomplete": false,
+      "route": "title_fallback",
+      "candidate_count": 0,
+      "verified_author_candidates": 0,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB02",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": false,
+      "route": "author_title",
+      "candidate_count": 2,
+      "verified_author_candidates": 2,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB03",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": false,
+      "route": "author",
+      "candidate_count": 1,
+      "verified_author_candidates": 1,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 40,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB05",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": false,
+      "route": "author_title",
+      "candidate_count": 1,
+      "verified_author_candidates": 1,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB06",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 48,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB07",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": false,
+      "route": "title_fallback",
+      "candidate_count": 1,
+      "verified_author_candidates": 0,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB08",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB09",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB10",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB11",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB12",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB13",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB14",
+      "scenario": "author_title",
+      "state": "not_found",
+      "incomplete": false,
+      "route": "title_fallback",
+      "candidate_count": 0,
+      "verified_author_candidates": 0,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB15",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": false,
+      "route": "author_title",
+      "candidate_count": 4,
+      "verified_author_candidates": 4,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB16",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 31,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB17",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author",
+      "candidate_count": 5,
+      "verified_author_candidates": 0,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB19",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author",
+      "candidate_count": 15,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB20",
+      "scenario": "author_title",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB01",
+      "scenario": "title_only",
+      "state": "not_found",
+      "incomplete": false,
+      "route": "title",
+      "candidate_count": 0,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB02",
+      "scenario": "title_only",
+      "state": "waiting",
+      "incomplete": false,
+      "route": "title",
+      "candidate_count": 2,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB03",
+      "scenario": "title_only",
+      "state": "not_found",
+      "incomplete": false,
+      "route": "title",
+      "candidate_count": 0,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "title_only",
+      "state": "complete",
+      "incomplete": false,
+      "route": null,
+      "candidate_count": null,
+      "verified_author_candidates": null,
+      "version_count": 1,
+      "expected_identity_match": false,
+      "error": null
+    },
+    {
+      "case_id": "FB05",
+      "scenario": "title_only",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "title",
+      "candidate_count": 6,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB06",
+      "scenario": "title_only",
+      "state": "waiting",
+      "incomplete": false,
+      "route": "title",
+      "candidate_count": 1,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB07",
+      "scenario": "title_only",
+      "state": "complete",
+      "incomplete": false,
+      "route": null,
+      "candidate_count": null,
+      "verified_author_candidates": null,
+      "version_count": 2,
+      "expected_identity_match": false,
+      "error": null
+    },
+    {
+      "case_id": "FB08",
+      "scenario": "title_only",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "title",
+      "candidate_count": 0,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB09",
+      "scenario": "title_only",
+      "state": "not_found",
+      "incomplete": false,
+      "route": "title",
+      "candidate_count": 0,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB10",
+      "scenario": "title_only",
+      "state": "complete",
+      "incomplete": false,
+      "route": null,
+      "candidate_count": null,
+      "verified_author_candidates": null,
+      "version_count": 1,
+      "expected_identity_match": true,
+      "error": null
+    },
+    {
+      "case_id": "FB11",
+      "scenario": "title_only",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "title",
+      "candidate_count": 25,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB12",
+      "scenario": "title_only",
+      "state": "not_found",
+      "incomplete": false,
+      "route": "title",
+      "candidate_count": 0,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB13",
+      "scenario": "title_only",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "title",
+      "candidate_count": 0,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB14",
+      "scenario": "title_only",
+      "state": "not_found",
+      "incomplete": false,
+      "route": "title",
+      "candidate_count": 0,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB15",
+      "scenario": "title_only",
+      "state": "waiting",
+      "incomplete": false,
+      "route": "title",
+      "candidate_count": 4,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB16",
+      "scenario": "title_only",
+      "state": "not_found",
+      "incomplete": false,
+      "route": "title",
+      "candidate_count": 0,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB17",
+      "scenario": "title_only",
+      "state": "not_found",
+      "incomplete": false,
+      "route": "title",
+      "candidate_count": 0,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "title_only",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "title",
+      "candidate_count": 25,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB19",
+      "scenario": "title_only",
+      "state": "not_found",
+      "incomplete": false,
+      "route": "title",
+      "candidate_count": 0,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB20",
+      "scenario": "title_only",
+      "state": "not_found",
+      "incomplete": false,
+      "route": "title",
+      "candidate_count": 0,
+      "verified_author_candidates": null,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB01",
+      "scenario": "quoted_spacing",
+      "state": "not_found",
+      "incomplete": false,
+      "route": "title_fallback",
+      "candidate_count": 0,
+      "verified_author_candidates": 0,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB02",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": false,
+      "route": "author_title",
+      "candidate_count": 2,
+      "verified_author_candidates": 2,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB03",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": false,
+      "route": "author",
+      "candidate_count": 1,
+      "verified_author_candidates": 1,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 40,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB05",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": false,
+      "route": "author_title",
+      "candidate_count": 1,
+      "verified_author_candidates": 1,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB06",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 48,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB07",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": false,
+      "route": "title_fallback",
+      "candidate_count": 1,
+      "verified_author_candidates": 0,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB08",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB09",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB10",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB11",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB12",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB13",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB14",
+      "scenario": "quoted_spacing",
+      "state": "not_found",
+      "incomplete": false,
+      "route": "title_fallback",
+      "candidate_count": 0,
+      "verified_author_candidates": 0,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB15",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": false,
+      "route": "author_title",
+      "candidate_count": 4,
+      "verified_author_candidates": 4,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB16",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 31,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB17",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author",
+      "candidate_count": 5,
+      "verified_author_candidates": 0,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB19",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author",
+      "candidate_count": 15,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    },
+    {
+      "case_id": "FB20",
+      "scenario": "quoted_spacing",
+      "state": "waiting",
+      "incomplete": true,
+      "route": "author_pages",
+      "candidate_count": 50,
+      "verified_author_candidates": 5,
+      "version_count": null,
+      "expected_identity_match": null,
+      "error": null
+    }
+  ],
+  "live_requests": 172,
+  "replayed_responses": 132,
+  "calls": [
+    {
+      "case_id": "FB01",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786186603,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB01",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786192748,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB02",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786198903,
+      "count": 25,
+      "pages": 7,
+      "total": 175
+    },
+    {
+      "case_id": "FB02",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786205059,
+      "count": 2,
+      "pages": 1,
+      "total": 2
+    },
+    {
+      "case_id": "FB02",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786208215
+    },
+    {
+      "case_id": "FB02",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786211371
+    },
+    {
+      "case_id": "FB03",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786214515,
+      "count": 1,
+      "pages": 1,
+      "total": 1
+    },
+    {
+      "case_id": "FB03",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786217671
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786220827,
+      "count": 25,
+      "pages": 2,
+      "total": 40
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786226971,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786233116,
+      "count": 15,
+      "pages": 2,
+      "total": 40
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786236261
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786239405
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786242550
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786245694
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786248839
+    },
+    {
+      "case_id": "FB05",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786251984,
+      "count": 25,
+      "pages": 14,
+      "total": 343
+    },
+    {
+      "case_id": "FB05",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786258128,
+      "count": 1,
+      "pages": 1,
+      "total": 1
+    },
+    {
+      "case_id": "FB05",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786261328
+    },
+    {
+      "case_id": "FB06",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786264473,
+      "count": 23,
+      "pages": 4,
+      "total": 77
+    },
+    {
+      "case_id": "FB06",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786270629,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB06",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786276785,
+      "count": 25,
+      "pages": 4,
+      "total": 77
+    },
+    {
+      "case_id": "FB06",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786279940
+    },
+    {
+      "case_id": "FB06",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786283096
+    },
+    {
+      "case_id": "FB06",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786286241
+    },
+    {
+      "case_id": "FB06",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786289396
+    },
+    {
+      "case_id": "FB06",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786292541
+    },
+    {
+      "case_id": "FB07",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786295686,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB07",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786301841,
+      "count": 1,
+      "pages": 1,
+      "total": 1
+    },
+    {
+      "case_id": "FB07",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786304986
+    },
+    {
+      "case_id": "FB08",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786308142,
+      "count": 25,
+      "pages": 8,
+      "total": 190
+    },
+    {
+      "case_id": "FB08",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786314286,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB08",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786320442,
+      "count": 25,
+      "pages": 8,
+      "total": 190
+    },
+    {
+      "case_id": "FB08",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786323587
+    },
+    {
+      "case_id": "FB08",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786326731
+    },
+    {
+      "case_id": "FB08",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786329887
+    },
+    {
+      "case_id": "FB08",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786333043
+    },
+    {
+      "case_id": "FB08",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786336198
+    },
+    {
+      "case_id": "FB09",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786339343,
+      "count": 25,
+      "pages": 3,
+      "total": 60
+    },
+    {
+      "case_id": "FB09",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786345488,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB09",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786351644,
+      "count": 25,
+      "pages": 3,
+      "total": 60
+    },
+    {
+      "case_id": "FB09",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786354777
+    },
+    {
+      "case_id": "FB09",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786357922
+    },
+    {
+      "case_id": "FB09",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786361077
+    },
+    {
+      "case_id": "FB09",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786364211
+    },
+    {
+      "case_id": "FB09",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786367367
+    },
+    {
+      "case_id": "FB10",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786370522,
+      "count": 25,
+      "pages": 8,
+      "total": 193
+    },
+    {
+      "case_id": "FB10",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786376678,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB10",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786382834,
+      "count": 25,
+      "pages": 8,
+      "total": 193
+    },
+    {
+      "case_id": "FB10",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786386001
+    },
+    {
+      "case_id": "FB10",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786389156
+    },
+    {
+      "case_id": "FB10",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786392312
+    },
+    {
+      "case_id": "FB10",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786395468
+    },
+    {
+      "case_id": "FB10",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786398624
+    },
+    {
+      "case_id": "FB11",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786401779,
+      "count": 25,
+      "pages": 6,
+      "total": 131
+    },
+    {
+      "case_id": "FB11",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786407946,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB11",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786414102,
+      "count": 25,
+      "pages": 6,
+      "total": 131
+    },
+    {
+      "case_id": "FB11",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786417258
+    },
+    {
+      "case_id": "FB11",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786420425
+    },
+    {
+      "case_id": "FB11",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786423591
+    },
+    {
+      "case_id": "FB11",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786426736
+    },
+    {
+      "case_id": "FB11",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786429903
+    },
+    {
+      "case_id": "FB12",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786433070,
+      "count": 25,
+      "pages": 4,
+      "total": 86
+    },
+    {
+      "case_id": "FB12",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786439237,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB12",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786445392,
+      "count": 25,
+      "pages": 4,
+      "total": 86
+    },
+    {
+      "case_id": "FB12",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786448537
+    },
+    {
+      "case_id": "FB12",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786451693
+    },
+    {
+      "case_id": "FB12",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786454848
+    },
+    {
+      "case_id": "FB12",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786458004
+    },
+    {
+      "case_id": "FB12",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786461138
+    },
+    {
+      "case_id": "FB13",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786464293,
+      "count": 25,
+      "pages": 14,
+      "total": 334
+    },
+    {
+      "case_id": "FB13",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786470449,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB13",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786476616,
+      "count": 25,
+      "pages": 14,
+      "total": 334
+    },
+    {
+      "case_id": "FB13",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786479783
+    },
+    {
+      "case_id": "FB13",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786482939
+    },
+    {
+      "case_id": "FB13",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786486094
+    },
+    {
+      "case_id": "FB13",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786489250
+    },
+    {
+      "case_id": "FB13",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786492406
+    },
+    {
+      "case_id": "FB14",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786495561,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB14",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786501717,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB15",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786507873,
+      "count": 25,
+      "pages": 8,
+      "total": 192
+    },
+    {
+      "case_id": "FB15",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786514018,
+      "count": 4,
+      "pages": 1,
+      "total": 4
+    },
+    {
+      "case_id": "FB15",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786517211
+    },
+    {
+      "case_id": "FB15",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786520362
+    },
+    {
+      "case_id": "FB15",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786523507
+    },
+    {
+      "case_id": "FB15",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786526641
+    },
+    {
+      "case_id": "FB16",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786529785,
+      "count": 25,
+      "pages": 2,
+      "total": 31
+    },
+    {
+      "case_id": "FB16",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786535930,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB16",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786542086,
+      "count": 6,
+      "pages": 2,
+      "total": 31
+    },
+    {
+      "case_id": "FB16",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786545241
+    },
+    {
+      "case_id": "FB16",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786548397
+    },
+    {
+      "case_id": "FB16",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786551553
+    },
+    {
+      "case_id": "FB16",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786554708
+    },
+    {
+      "case_id": "FB16",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786557864
+    },
+    {
+      "case_id": "FB17",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786561009,
+      "count": 6,
+      "pages": 1,
+      "total": 6
+    },
+    {
+      "case_id": "FB17",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786564153
+    },
+    {
+      "case_id": "FB17",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786567298
+    },
+    {
+      "case_id": "FB17",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786570465
+    },
+    {
+      "case_id": "FB17",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786573620
+    },
+    {
+      "case_id": "FB17",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786576776
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786579932,
+      "count": 25,
+      "pages": 7,
+      "total": 161
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786586077,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786592232,
+      "count": 25,
+      "pages": 7,
+      "total": 161
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786595388
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786598544
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786601700
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786604844
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786607989
+    },
+    {
+      "case_id": "FB19",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786611133,
+      "count": 16,
+      "pages": 1,
+      "total": 16
+    },
+    {
+      "case_id": "FB19",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786614289
+    },
+    {
+      "case_id": "FB19",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786617423
+    },
+    {
+      "case_id": "FB19",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786620589
+    },
+    {
+      "case_id": "FB19",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786623723
+    },
+    {
+      "case_id": "FB19",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786626878
+    },
+    {
+      "case_id": "FB20",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786630034,
+      "count": 25,
+      "pages": 26,
+      "total": 641
+    },
+    {
+      "case_id": "FB20",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786636190,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB20",
+      "scenario": "author_title",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786642335,
+      "count": 25,
+      "pages": 26,
+      "total": 641
+    },
+    {
+      "case_id": "FB20",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786645490
+    },
+    {
+      "case_id": "FB20",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786648657
+    },
+    {
+      "case_id": "FB20",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786651813
+    },
+    {
+      "case_id": "FB20",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786654958
+    },
+    {
+      "case_id": "FB20",
+      "scenario": "author_title",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786658124
+    },
+    {
+      "case_id": "FB01",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786661269,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB02",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786667425,
+      "count": 2,
+      "pages": 1,
+      "total": 2
+    },
+    {
+      "case_id": "FB03",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786673581,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB03",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786679748,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786685903,
+      "count": 5,
+      "pages": 1,
+      "total": 5
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786689059
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786692204
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786695359
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786698504
+    },
+    {
+      "case_id": "FB04",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786701660
+    },
+    {
+      "case_id": "FB05",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786704815,
+      "count": 6,
+      "pages": 1,
+      "total": 6
+    },
+    {
+      "case_id": "FB05",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786707971
+    },
+    {
+      "case_id": "FB05",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786711127
+    },
+    {
+      "case_id": "FB05",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786714271
+    },
+    {
+      "case_id": "FB05",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786717427
+    },
+    {
+      "case_id": "FB06",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786720572,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB06",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786726728,
+      "count": 1,
+      "pages": 1,
+      "total": 1
+    },
+    {
+      "case_id": "FB06",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786729883
+    },
+    {
+      "case_id": "FB07",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786733039,
+      "count": 1,
+      "pages": 1,
+      "total": 1
+    },
+    {
+      "case_id": "FB07",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786739195,
+      "count": 4,
+      "pages": 1,
+      "total": 4
+    },
+    {
+      "case_id": "FB07",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786742350
+    },
+    {
+      "case_id": "FB07",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786745495
+    },
+    {
+      "case_id": "FB07",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786748651
+    },
+    {
+      "case_id": "FB08",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786751817,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB08",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786757973,
+      "count": 2,
+      "pages": 1,
+      "total": 2
+    },
+    {
+      "case_id": "FB09",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786764118,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB09",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786770263,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB10",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786776407,
+      "count": 1,
+      "pages": 1,
+      "total": 1
+    },
+    {
+      "case_id": "FB10",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786779563
+    },
+    {
+      "case_id": "FB10",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786782719,
+      "count": 1,
+      "pages": 1,
+      "total": 1
+    },
+    {
+      "case_id": "FB11",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786788875,
+      "count": 25,
+      "pages": 2,
+      "total": 38
+    },
+    {
+      "case_id": "FB11",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786792042
+    },
+    {
+      "case_id": "FB12",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786795197,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB12",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786801342,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB13",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786807476,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB13",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786813632,
+      "count": 2,
+      "pages": 1,
+      "total": 2
+    },
+    {
+      "case_id": "FB14",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786819776,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB15",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786825932,
+      "count": 4,
+      "pages": 1,
+      "total": 4
+    },
+    {
+      "case_id": "FB16",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786832088,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB16",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786838233,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB17",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786844377,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB17",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786850522,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786856678,
+      "count": 25,
+      "pages": 5,
+      "total": 118
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786859834
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786862978
+    },
+    {
+      "case_id": "FB18",
+      "scenario": "title_only",
+      "kind": "gallery",
+      "status": 200,
+      "started_at": 1796786866134
+    },
+    {
+      "case_id": "FB19",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786869279,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB19",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786875434,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB20",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786881590,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    },
+    {
+      "case_id": "FB20",
+      "scenario": "title_only",
+      "kind": "search",
+      "status": 200,
+      "started_at": 1796786887746,
+      "count": 0,
+      "pages": 0,
+      "total": 0
+    }
+  ],
+  "blocked": null,
+  "limitations": "No true inputs, authors, titles, candidate/gallery IDs, query URLs, Facebook content, cookies or credentials persisted. Two samples overlap prior exploratory cases. Candidate counts do not prove a work was found; no manual selection or AI aliases used."
+}

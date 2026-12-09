@@ -1,0 +1,218 @@
+{
+  "checked_date": "2026-12-09",
+  "mode": "v0.5.1-production-author-first-session-and-scheduler-with-anonymous-HTTP-not-Chrome-runtime",
+  "blocked": null,
+  "cases": [
+    {
+      "case_index": 1,
+      "state": "waiting",
+      "incomplete": true,
+      "candidate_count": 15,
+      "version_count": null,
+      "search_route": "author",
+      "error": null
+    },
+    {
+      "case_index": 2,
+      "state": "waiting",
+      "incomplete": true,
+      "candidate_count": 15,
+      "version_count": null,
+      "search_route": "title_fallback",
+      "error": null
+    },
+    {
+      "case_index": 3,
+      "state": "waiting",
+      "incomplete": true,
+      "candidate_count": 50,
+      "version_count": null,
+      "search_route": "author_pages",
+      "error": null
+    },
+    {
+      "case_index": 4,
+      "state": "waiting",
+      "incomplete": true,
+      "candidate_count": 50,
+      "version_count": null,
+      "search_route": "author_pages",
+      "error": null
+    }
+  ],
+  "calls": [
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796784659570,
+      "count": 16,
+      "total": 16,
+      "pages": 1
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784662647
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784665791
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784668934
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784672088
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784675254
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796784678404,
+      "count": 0,
+      "total": 0,
+      "pages": 0
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796784684655,
+      "count": 18,
+      "total": 18,
+      "pages": 1
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784687720
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784690858
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784694014
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784697138
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784700281
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796784703430,
+      "count": 25,
+      "total": 60,
+      "pages": 3
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796784709613,
+      "count": 0,
+      "total": 0,
+      "pages": 0
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796784715755,
+      "count": 25,
+      "total": 60,
+      "pages": 3
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784718878
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784722029
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784725186
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784728326
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784731485
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796784734637,
+      "count": 25,
+      "total": 161,
+      "pages": 7
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796784740843,
+      "count": 0,
+      "total": 0,
+      "pages": 0
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796784746982,
+      "count": 25,
+      "total": 161,
+      "pages": 7
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784750112
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784753284
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784756446
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784759604
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784762749
+    }
+  ],
+  "limitations": "No input, title, author, gallery ID, URL, credentials or content persisted; candidate metadata printed only for this test response. Not A6 end-to-end acceptance."
+}

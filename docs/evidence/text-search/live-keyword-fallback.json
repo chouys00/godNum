@@ -1,0 +1,10 @@
+{
+  "checked_date": "2026-12-08",
+  "method": "anonymous_public_search",
+  "input_case": "user_supplied_title_keywords",
+  "http_status": 200,
+  "result_count": 0,
+  "num_pages": 0,
+  "total": 0,
+  "limitation": "Book metadata query only; no match asserted. No titles, IDs, query URL or content retained."
+}

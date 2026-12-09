@@ -8,13 +8,14 @@
   </head>
   <body>
     <main>
-      <h1>God Number Lookup</h1>
+      <header class="app-header"><span class="brand-mark" aria-hidden="true">GN</span><div><p class="eyebrow">GOD NUMBER LOOKUP</p><h1>查找作品</h1></div><span class="platform-label">N 站</span></header>
       <form id="lookup-form" novalidate>
-        <label for="lookup-numbers">六位數號碼（最多 10 組）</label>
-        <textarea id="lookup-numbers" name="lookup-numbers" inputmode="numeric" autocomplete="off" maxlength="100" required aria-describedby="format-help" rows="5"></textarea>
-        <p id="format-help">以換行、空白或逗號分隔 1 至 10 組號碼；查詢會依序進行，避免超過來源 API 的速率限制。</p>
-        <button id="lookup-button" type="submit">查詢</button>
+        <div class="form-heading"><label for="lookup-numbers">號碼或作品名稱</label><span class="hint">最多 10 筆</span></div>
+        <textarea id="lookup-numbers" name="lookup-numbers" autocomplete="off" spellcheck="false" maxlength="5100" required aria-describedby="format-help" rows="5" placeholder="123456&#10;[作者] 作品名稱&#10;或只輸入作品名稱"></textarea>
+        <p id="format-help" class="hint">每行一筆，可混合號碼與名稱，作者可省略。純數字仍可用空白或逗號分隔。</p>
+        <div class="form-actions"><button id="lookup-button" type="submit">查詢作品</button><button id="cancel-button" type="button" class="secondary" hidden>取消查詢</button></div>
       </form>
+      <div class="results-heading"><h2>查詢結果</h2><span class="hint">明確時自動接續</span></div>
       <p id="status" role="status" aria-live="polite" aria-atomic="true"></p>
 
       <div id="batch-result-list" hidden role="region" aria-label="查詢結果"></div>

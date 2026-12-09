@@ -1,0 +1,34 @@
+{
+  "checked_date": "2026-12-09",
+  "cases": [
+    {
+      "case_index": 1,
+      "status": 200,
+      "count": 16,
+      "total": 16,
+      "pages": 1
+    },
+    {
+      "case_index": 2,
+      "status": 200,
+      "count": 0,
+      "total": 0,
+      "pages": 0
+    },
+    {
+      "case_index": 3,
+      "status": 200,
+      "count": 25,
+      "total": 60,
+      "pages": 3
+    },
+    {
+      "case_index": 4,
+      "status": 200,
+      "count": 25,
+      "total": 161,
+      "pages": 7
+    }
+  ],
+  "limitation": "Only anonymous counts retained; no input, title, author, gallery ID or URL stored."
+}

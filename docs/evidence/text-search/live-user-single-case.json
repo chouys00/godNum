@@ -1,0 +1,49 @@
+{
+  "checked_date": "2026-12-09",
+  "mode": "v0.5.1-production-author-first-session-and-scheduler-with-anonymous-HTTP-not-Chrome-runtime",
+  "blocked": null,
+  "cases": [
+    {
+      "case_index": 1,
+      "state": "complete",
+      "incomplete": false,
+      "candidate_count": null,
+      "verified_author_candidates": null,
+      "version_count": 1,
+      "search_route": null,
+      "error": null
+    }
+  ],
+  "calls": [
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796785103808,
+      "count": 25,
+      "total": 42,
+      "pages": 2
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796785109942,
+      "count": 1,
+      "total": 1,
+      "pages": 1
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796785113059
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796785116205,
+      "count": 1,
+      "total": 1,
+      "pages": 1
+    }
+  ],
+  "limitations": "No input, title, author, gallery ID, URL, credentials or content persisted; candidate metadata printed only for this test response. Not A6 end-to-end acceptance."
+}

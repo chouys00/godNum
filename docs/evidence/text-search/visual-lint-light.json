@@ -1,0 +1,23 @@
+[
+  {
+    "findings": [],
+    "overflow": false,
+    "viewport": 1280,
+    "scheme": "light",
+    "mode": "production media rules forced by fixture harness"
+  },
+  {
+    "findings": [],
+    "overflow": false,
+    "viewport": 390,
+    "scheme": "light",
+    "mode": "production media rules forced by fixture harness"
+  },
+  {
+    "findings": [],
+    "overflow": false,
+    "viewport": 320,
+    "scheme": "light",
+    "mode": "production media rules forced by fixture harness"
+  }
+]

@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "God Number Lookup",
-  "version": "0.4.1",
-  "description": "Batch lookup source metadata and matching Chinese editions.",
+  "version": "0.5.1",
+  "description": "Batch lookup by number, title or optional author, with verified editions.",
   "minimum_chrome_version": "114",
   "permissions": ["sidePanel", "search", "storage"],
   "host_permissions": ["https://nhentai.net/*"],

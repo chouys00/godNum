@@ -11,10 +11,11 @@ export function buildGalleryApiUrl(number) {
   return `${NHENTAI_API_ORIGIN}/api/v2/galleries/${validation.value}`;
 }
 
-export function buildSearchApiUrl(query) {
-  const normalized = cleanText(query);
+export function buildSearchApiUrl(query, page = 1) {
+  const normalized = cleanText(query, 1024);
   if (!normalized) throw new TypeError("搜尋標題不可為空。");
-  const parameters = new URLSearchParams({ query: normalized, sort: "date", page: "1" });
+  if (!Number.isInteger(page) || page < 1 || page > 2) throw new TypeError("搜尋頁碼只能為 1 或 2。");
+  const parameters = new URLSearchParams({ query: normalized, sort: "date", page: String(page) });
   return `${NHENTAI_API_ORIGIN}/api/v2/search?${parameters.toString()}`;
 }
 
@@ -44,6 +45,7 @@ export function parseGalleryResponse(value, expectedNumber) {
     credit: leadingCredit(rawTitle),
     artists: tagNames(tags, "artist"),
     groups: tagNames(tags, "group"),
+    languages: tagNames(tags, "language"),
     pageCount: Number.isInteger(value.num_pages) && value.num_pages > 0 ? value.num_pages : null
   };
 }
@@ -130,10 +132,10 @@ function comparisonKey(value) {
     .replace(/[\s\p{P}\p{S}]/gu, "");
 }
 
-function cleanText(value) {
+function cleanText(value, limit = MAX_TEXT_LENGTH) {
   if (typeof value !== "string") return null;
   const text = value.replace(/[\u0000-\u001f\u007f]/gu, " ").replace(/\s+/gu, " ").trim();
-  return text ? text.slice(0, MAX_TEXT_LENGTH) : null;
+  return text ? text.slice(0, limit) : null;
 }
 
 function isPlainObject(value) {

@@ -1,0 +1,127 @@
+{
+  "checked_date": "2026-12-08",
+  "source": "https://nhentai.net/api/v2/openapi.json",
+  "version": "2.0.0+bc75aef",
+  "pagination": {
+    "properties": {
+      "result": {
+        "items": {
+          "$ref": "#/components/schemas/GalleryListItem"
+        },
+        "type": "array",
+        "title": "Result"
+      },
+      "num_pages": {
+        "type": "integer",
+        "title": "Num Pages"
+      },
+      "per_page": {
+        "type": "integer",
+        "title": "Per Page",
+        "default": 25
+      },
+      "total": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Total"
+      }
+    },
+    "type": "object",
+    "required": [
+      "result",
+      "num_pages"
+    ],
+    "title": "PaginatedResponse[GalleryListItem]"
+  },
+  "item": {
+    "properties": {
+      "id": {
+        "type": "integer",
+        "title": "Id"
+      },
+      "media_id": {
+        "type": "string",
+        "title": "Media Id"
+      },
+      "english_title": {
+        "type": "string",
+        "title": "English Title"
+      },
+      "japanese_title": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "title": "Japanese Title"
+      },
+      "thumbnail": {
+        "type": "string",
+        "title": "Thumbnail"
+      },
+      "thumbnail_width": {
+        "type": "integer",
+        "title": "Thumbnail Width"
+      },
+      "thumbnail_height": {
+        "type": "integer",
+        "title": "Thumbnail Height"
+      },
+      "num_pages": {
+        "type": "integer",
+        "title": "Num Pages",
+        "default": 0
+      },
+      "num_favorites": {
+        "type": "integer",
+        "title": "Num Favorites",
+        "default": 0
+      },
+      "tag_ids": {
+        "items": {
+          "type": "integer"
+        },
+        "type": "array",
+        "title": "Tag Ids",
+        "default": []
+      },
+      "blacklisted": {
+        "type": "boolean",
+        "title": "Blacklisted",
+        "default": false
+      },
+      "suggestion": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/GallerySuggestionRef"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "type": "object",
+    "required": [
+      "id",
+      "media_id",
+      "english_title",
+      "thumbnail",
+      "thumbnail_width",
+      "thumbnail_height"
+    ],
+    "title": "GalleryListItem",
+    "description": "Lightweight gallery for list views.\nUsed in search results, tag listings, homepage."
+  },
+  "gallery_rate": "Get a single gallery with full details and optional includes.\n\n---\n\n**Auth:** Public (optional User Token or API Key for personalization)\n\n**Rate limits:**\n\nWhen `auth=anon`:\n  - 20/1min per IP\n\nWhen `auth=user|key`:\n  - 45/1min per IP",
+  "search_rate": "Search galleries.\n\nSupports:\n- Keywords: `word`\n- Exact phrases: `\"exact phrase\"`\n- Negation: `-word`, `-\"exact phrase\"`, `-artist:name`\n- Tag filters: `artist:name`, `language:english`, `tag:\"big breasts\"`\n- Numeric filters: `pages:>10`, `favorites:>=100`\n- Date filters: `uploaded:<7d`, `uploaded:>1m`\n\n---\n\n**Auth:** Public (optional User Token or API Key for personalization)\n\n**Rate limits:**\n\nWhen `auth=anon`:\n  - 10/1min per IP\n\nWhen `auth=user|key`:\n  - 20/1min per IP"
+}

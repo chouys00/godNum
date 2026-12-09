@@ -8,7 +8,9 @@ const css = await readFile(new URL("../../src/ui/side-panel.css", import.meta.ur
 assert.match(html, /<label\s+for="lookup-numbers">[^<]+<\/label>/);
 assert.match(html, /<textarea[^>]+id="lookup-numbers"[^>]+required/);
 assert.match(html, /id="status"[^>]+role="status"[^>]+aria-live="polite"[^>]+aria-atomic="true"/);
-assert.match(html, /以換行、空白或逗號分隔 1 至 10 組號碼/);
+assert.match(html, /每行一筆，可混合號碼與名稱，作者可省略/);
+assert.match(html, /maxlength="5100"/);
+assert.doesNotMatch(html, /inputmode="numeric"/);
 assert.match(script, /kind === "error" \? "錯誤" : "狀態"/);
 assert.match(script, /setAttribute\("aria-invalid", "true"\)/);
 assert.match(script, /validateBatchLookupNumbers\(input\.value\)/);

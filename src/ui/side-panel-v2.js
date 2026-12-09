@@ -1,4 +1,6 @@
 import { validateBatchLookupNumbers } from "../core/lookup.js";
+import { parseLookupInput } from "../core/text-query.js";
+import { streamMixedResults } from "./text-results.js";
 
 const form = document.querySelector("#lookup-form");
 const input = document.querySelector("#lookup-numbers");
@@ -6,6 +8,9 @@ const lookupButton = document.querySelector("#lookup-button");
 const status = document.querySelector("#status");
 const resultList = document.querySelector("#batch-result-list");
 const cards = new Map();
+const cancelButton = document.querySelector("#cancel-button");
+let cancelCurrent = null;
+cancelButton?.addEventListener("click", () => cancelCurrent?.());
 
 function showStatus(message, kind = "info") {
   status.textContent = `${kind === "error" ? "錯誤" : "狀態"}：${message}`;
@@ -15,24 +20,31 @@ function showStatus(message, kind = "info") {
 form.addEventListener("submit", async (event) => {
   event.preventDefault();
   if (lookupButton.disabled) return;
-  const validation = validateBatchLookupNumbers(input.value);
-  if (!validation.ok) {
+  const parsed = parseLookupInput(input.value);
+  const validation = /^[0-9\s,，]+$/u.test(input.value) ? validateBatchLookupNumbers(input.value) : parsed;
+  if (!parsed.ok || !validation.ok) {
     input.setAttribute("aria-invalid", "true");
-    showStatus(validation.message, "error");
+    showStatus(parsed.message || validation.message, "error");
     return;
   }
   input.setAttribute("aria-invalid", "false");
   clearResults();
 
   lookupButton.disabled = true;
-  showStatus(`正在查詢 ${validation.value.length} 組；取得資料後會立即顯示，中文版本隨後補上。`);
+  if (cancelButton) cancelButton.hidden = false;
+  const entries = parsed.entries;
+  showStatus(`正在查詢 ${entries.length} 組；取得資料後會立即顯示，版本隨後補上。`);
   try {
-    const completed = await streamResults(validation.value);
-    showStatus(`查詢完成：${completed}/${validation.value.length} 組已取得資料。`);
+    const completed = entries.every(entry => entry.kind === "number")
+      ? await streamResults(entries.map(entry => entry.number))
+      : await streamMixedResults(input.value, entries, { resultList, showStatus, renderSource, setCancel: close => { cancelCurrent = close; } });
+    showStatus(`查詢完成：${completed}/${entries.length} 組已取得資料。`);
   } catch (error) {
     showStatus(error?.message || "查詢失敗。", "error");
   } finally {
     lookupButton.disabled = false;
+    cancelCurrent = null;
+    if (cancelButton) cancelButton.hidden = true;
   }
 });
 
@@ -61,6 +73,7 @@ function streamResults(numbers) {
       if (error) reject(error); else resolve(completed);
     }
     const close = () => finish(new Error("查詢已取消。"));
+    cancelCurrent = close;
     window.addEventListener("pagehide", close, { once: true });
     port.onDisconnect.addListener(() => {
       const error = chrome.runtime.lastError;

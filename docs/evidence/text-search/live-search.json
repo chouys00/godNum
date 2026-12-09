@@ -1,0 +1,12 @@
+{
+  "checked_date": "2026-12-08",
+  "method": "anonymous_public_search",
+  "input_case": "user_supplied_author_and_title",
+  "http_status": 200,
+  "result_count": 0,
+  "num_pages": 0,
+  "total": 0,
+  "item_has_id": false,
+  "item_has_english_title": false,
+  "limitation": "Search metadata only; not Chrome extension end-to-end acceptance. No title, author, ID, content, cookie or query URL retained."
+}

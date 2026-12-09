@@ -1,0 +1,16 @@
+{
+  "fixtureOnly": true,
+  "checks": [
+    "four-entry mixed outcome: automatic group, waiting candidates, long title, error",
+    "ten mixed entries retained separate cards including same gallery by text and number",
+    "eleven entries rejected before new requests",
+    "candidate selection by click and Enter resumed only that entry",
+    "waiting entry did not block later entries",
+    "candidate removal restored focus to its heading",
+    "evidence disclosure opens with Enter",
+    "skip reaches DONE",
+    "cancel disables pending controls and restores submit",
+    "reload clears input and results"
+  ],
+  "consoleErrors": []
+}

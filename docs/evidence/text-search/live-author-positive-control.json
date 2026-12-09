@@ -1,0 +1,74 @@
+{
+  "checked_date": "2026-12-09",
+  "mode": "v0.5.1-production-author-first-session-and-scheduler-with-anonymous-HTTP-not-Chrome-runtime",
+  "blocked": null,
+  "cases": [
+    {
+      "case_index": 1,
+      "state": "complete",
+      "incomplete": true,
+      "candidate_count": null,
+      "verified_author_candidates": null,
+      "version_count": 1,
+      "search_route": null,
+      "error": null
+    }
+  ],
+  "calls": [
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796784832900,
+      "count": 25,
+      "total": 60,
+      "pages": 3
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796784839016,
+      "count": 1,
+      "total": 1,
+      "pages": 1
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784842130
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796784845297,
+      "count": 25,
+      "total": 1661,
+      "pages": 67
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784848419
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784851568
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784854860
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784857861
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796784861009
+    }
+  ],
+  "limitations": "No input, title, author, gallery ID, URL, credentials or content persisted; candidate metadata printed only for this test response. Not A6 end-to-end acceptance."
+}

@@ -1,0 +1,14 @@
+{
+  "checked_date": "2026-12-08",
+  "spec_source": "https://nhentai.net/api/v2/openapi.json",
+  "site_info_http_status": 403,
+  "api_search_parameters": ["query", "sort", "page"],
+  "documented_fuzzy_mode_parameter": false,
+  "tests": [
+    { "case": "plain_keyword", "http_status": 200, "total": 10, "num_pages": 1 },
+    { "case": "quoted_single_keyword", "http_status": 200, "total": 10, "num_pages": 1 },
+    { "case": "single_character_misspelling", "http_status": 200, "total": 0, "num_pages": 0 },
+    { "case": "quoted_title_and_explicit_artist_filter", "http_status": 200, "total": 0, "num_pages": 0 }
+  ],
+  "limitations": "Counts reflect this check, not the previous four-case run. No true inputs, titles, authors, gallery IDs, query URLs, credentials or content retained. One typo comparison does not establish the entire search algorithm. No user account settings inspected or modified."
+}

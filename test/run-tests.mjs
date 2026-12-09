@@ -1,5 +1,6 @@
 import "./lookup.test.mjs";
 import "./nhentai/nhentai-v2.test.mjs";
+await import("./nhentai/text-lookup.test.mjs");
 import "./source/message-schema-v2.test.mjs";
 import "./source/message-context-v2.test.mjs";
 import "./matching/text-normalization.test.mjs";

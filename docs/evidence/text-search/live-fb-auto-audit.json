@@ -1,0 +1,130 @@
+{
+  "checked_date": "2026-12-09",
+  "mode": "v0.5.1-production-author-first-session-and-scheduler-with-anonymous-HTTP-not-Chrome-runtime",
+  "blocked": null,
+  "cases": [
+    {
+      "case_index": 1,
+      "state": "complete",
+      "incomplete": false,
+      "candidate_count": null,
+      "verified_author_candidates": null,
+      "version_count": 1,
+      "search_route": null,
+      "error": null
+    },
+    {
+      "case_index": 2,
+      "state": "complete",
+      "incomplete": false,
+      "candidate_count": null,
+      "verified_author_candidates": null,
+      "version_count": 2,
+      "search_route": null,
+      "error": null
+    },
+    {
+      "case_index": 3,
+      "state": "complete",
+      "incomplete": false,
+      "candidate_count": null,
+      "verified_author_candidates": null,
+      "version_count": 1,
+      "search_route": null,
+      "error": null
+    }
+  ],
+  "calls": [
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796786985972,
+      "count": 5,
+      "total": 5,
+      "pages": 1
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796786989070
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796786992226
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796786995370
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796786998529
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796787001672
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796787004839,
+      "count": 1,
+      "total": 1,
+      "pages": 1
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796787008014
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796787011121,
+      "count": 4,
+      "total": 4,
+      "pages": 1
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796787014263
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796787017417
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796787020563
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796787023855,
+      "count": 1,
+      "total": 1,
+      "pages": 1
+    },
+    {
+      "kind": "gallery",
+      "status": 200,
+      "at": 1796787027187
+    },
+    {
+      "kind": "search",
+      "status": 200,
+      "at": 1796787030462,
+      "count": 1,
+      "total": 1,
+      "pages": 1
+    }
+  ],
+  "limitations": "No input, title, author, gallery ID, URL, credentials or content persisted; candidate metadata printed only for this test response. Not A6 end-to-end acceptance."
+}
